@@ -114,3 +114,20 @@ It does not constitute financial advice, solicitation, or recommendation to buy 
 Made with ⚡ by a Quant, for Quants.
 </div>
 ```
+
+---
+
+## 🆓 Free alternative to paid tools
+
+Quant AI Engine is free to use for education and research. It replaces paid market-analytics subscriptions with a transparent local dashboard:
+
+| Paid tool | What people pay for | Free alternative in Quant AI Engine |
+| :--- | :--- | :--- |
+| **TradingView Pro / Premium** | Paid plans for indicators, alerts and layouts | Free ML signals, Kelly position sizing, OOS backtests and candlestick charts |
+| **Bloomberg Terminal** | Expensive subscription for financial analytics | Free 7-model stacked ensemble and financial statements from public data |
+| **Tickeron** | Paid AI trading signals | Free local BUY / SELL / HOLD probabilities with published model logic |
+| **Danelfin** | Paid AI stock analytics | Free explainable ML dashboard with no account and no subscription |
+| **Simply Wall St Premium** | Paid visual company analytics | Free charts, risk sizing and equity-curve backtests |
+| **Zacks Premium** | Paid stock ranks and research | Free out-of-sample evaluation and no vendor lock-in |
+
+> **Disclaimer:** Educational and quantitative research only. This is not financial advice.
