@@ -1,6 +1,6 @@
 <img src=".github/readme-cover.svg" width="100%" alt="Quant — Inspect the model behind the signal." />
 
-[Quick Start](#guide-1)　·　[Architecture](#guide-2)　·　[Disclaimer](#guide-3)
+[Visual tour](#tour)　·　[Quick Start](#guide-1)　·　[Architecture](#guide-2)　·　[Disclaimer](#guide-3)
 
 # Quant AI Engine
 
@@ -12,6 +12,18 @@ Trace a result from input features through seven base models to the final consen
 <sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
 
 ---
+
+<a name="tour"></a>
+
+## Read an analysis
+
+<a href=".github/walkthrough.jpg"><img src=".github/walkthrough.jpg" width="100%" alt="Quant dashboard showing the ticker controls, price chart and conviction score." /></a>
+
+<sub>Streamlit screenshot with a synthetic DEMO price series. All displayed values are illustrative.</sub>
+
+1. Select a ticker, date range and interval in the sidebar.
+2. Run the analysis and compare the chart with the score.
+3. Inspect the backtest assumptions and drawdown before interpreting the results.
 
 ## 🌟 Overview
 
