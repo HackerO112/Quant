@@ -1,20 +1,15 @@
-<div align="center">
+<img src=".github/readme-cover.svg" width="100%" alt="Quant — Inspect the model behind the signal." />
 
-# ⚡ Quant AI Engine
+[Quick Start](#guide-1)　·　[Architecture](#guide-2)　·　[Disclaimer](#guide-3)
 
-**An institutional-grade, single-consensus Machine Learning trading dashboard built entirely in Streamlit.**
+# Quant AI Engine
 
-[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.30+-red.svg)](https://streamlit.io)
-[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Ensemble-orange.svg)](https://scikit-learn.org)
-[![XGBoost](https://img.shields.io/badge/XGBoost-2.0+-purple.svg)](https://xgboost.ai)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+Trace a result from input features through seven base models to the final consensus. Check the out-of-sample results and assumptions before interpreting any score. This is an analysis tool, not investment advice.
 
-*Zero-config setup • 7-Model Stacked Ensemble • Kelly Criterion Position Sizing • Sub-millisecond Execution Tracking*
+> **Check the split**  
+> Look at which observations the model trained on and which it evaluated later. Keep historical results separate from expectations for future performance.
 
-[🚀 Get Started](#-quick-start--zero-config) • [🧠 Architecture](#-black-box-architecture) • [🧮 Features](#-core-features) • [⚠️ Disclaimer](#-disclaimer)
-
-</div>
+<sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
 
 ---
 
@@ -23,6 +18,8 @@
 The Black-Box Quant AI Engine moves beyond simple technical analysis. It ingests raw market data, engineers high-precision financial features (including Garman-Klass volatility and Z-score normalized indicators), and passes them through a stacked ensemble of **7 distinct machine learning algorithms**. 
 
 The models vote, a meta-learner calculates the final probability, and the system outputs a single, definitive **BUY**, **SELL**, or **HOLD** signal—complete with Kelly Criterion-based position sizing and an out-of-sample equity curve.
+
+<a name="guide-1"></a>
 
 ## 🚀 Quick Start (Zero-Config)
 
@@ -39,6 +36,8 @@ streamlit run app.py
 *(Note: First run may take 10-20 seconds as it auto-installs the ML libraries via pip.)*
 
 ---
+
+<a name="guide-2"></a>
 
 ## 🧠 Black-Box Architecture
 
@@ -104,16 +103,12 @@ The application features a custom "Balanced Monochromatic" dark theme engineered
 
 ---
 
+<a name="guide-3"></a>
+
 ## ⚠️ Disclaimer
 
 **This software is for educational and quantitative research purposes only.** 
 It does not constitute financial advice, solicitation, or recommendation to buy or sell any securities. Machine learning models in finance are prone to overfitting and regime changes. Always paper-trade before risking real capital. Past model accuracy (OOS) does not guarantee future performance.
-
----
-<div align="center">
-Made with ⚡ by a Quant, for Quants.
-</div>
-```
 
 ---
 
